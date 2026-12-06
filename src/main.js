@@ -143,9 +143,9 @@ const upliftEl = document.getElementById('calc-uplift');
 const hoursEl = document.getElementById('calc-hours');
 const nicheRadios = document.querySelectorAll('input[name="calc-niche"]');
 
-const currencyFormatter = new Intl.NumberFormat('en-US', {
+const currencyFormatter = new Intl.NumberFormat('en-IN', {
   style: 'currency',
-  currency: 'USD',
+  currency: 'INR',
   maximumFractionDigits: 0,
 });
 
@@ -167,7 +167,7 @@ function updateRateCalculator() {
   viewsOut.textContent = formatCompactViews(viewsK);
   dealsOut.textContent = `${dealsPerMonth} ${dealsPerMonth === 1 ? 'deal' : 'deals'}`;
 
-  const selfRatePerDeal = Math.round(viewsK * 1.8 * nicheMultiplier);
+  const selfRatePerDeal = Math.round(viewsK * 20 * nicheMultiplier);
   const annualBaseline = selfRatePerDeal * dealsPerMonth * 12;
   const annualManaged = Math.round(annualBaseline * 3.0);
   const uplift = annualManaged - annualBaseline;
