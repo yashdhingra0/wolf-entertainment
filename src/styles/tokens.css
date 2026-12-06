@@ -1,0 +1,81 @@
+:root {
+  color-scheme: light dark;
+
+  /* Official Swiggy Orange + Pure Contemporary White + Deep Carbon */
+  --brand-orange: #ff5200;
+  --brand-orange-hover: #ff6a26;
+  --brand-orange-ink: #c63d00;
+  --brand-orange-tint: rgb(255 82 0 / 0.1);
+  --brand-orange-border: rgb(255 82 0 / 0.34);
+
+  /* Clean Contemporary Surfaces */
+  --white: #ffffff;
+  --alabaster: #f7f7f8;
+  --stone-soft: #efefef;
+  --stone-border: #e5e5e7;
+  --carbon: #0b0b0c;
+  --carbon-elevated: #141416;
+  --carbon-border: rgb(255 255 255 / 0.12);
+
+  /* Ink Hierarchy */
+  --ink-dark: #0b0b0c;
+  --ink-muted: #55555c;
+  --ink-light: #ffffff;
+  --ink-light-muted: #a6a6b0;
+
+  /* Semantic Status */
+  --error-ink: #b91c1c;
+  --success-ink: #166534;
+
+  /* Ultra-Modern Neo-Grotesque Font System (Zero Old-Skool Serifs) */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Grotesk', 'Inter', sans-serif;
+
+  /* Fluid Type Scale (max <= 2.5 * min for WCAG 1.4.4 zoom safety) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.375rem, 1.15rem + 1vw, 2rem);
+  --text-2xl: clamp(2rem, 1.45rem + 2.3vw, 3.35rem);
+  --text-hero: clamp(2.65rem, 1.8rem + 3.8vw, 5.15rem);
+
+  /* Spacing & Layout */
+  --container-max: 82rem;
+  --gutter: clamp(1.25rem, 3vw, 3rem);
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Kinetic Motion Curves */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 420ms;
+  --dur-slow: 820ms;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink-muted: #222226;
+    --ink-light-muted: #f2f2f6;
+    --stone-border: #8b8b94;
+    --brand-orange-ink: #992e00;
+  }
+}
+
+@media (forced-colors: active) {
+  :root {
+    --white: Canvas;
+    --alabaster: Canvas;
+    --stone-soft: Canvas;
+    --carbon: Canvas;
+    --carbon-elevated: Canvas;
+    --ink-dark: CanvasText;
+    --ink-light: CanvasText;
+    --brand-orange: Highlight;
+    --brand-orange-ink: Highlight;
+  }
+}
