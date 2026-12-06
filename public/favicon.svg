@@ -1,4 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#FF5200"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#0B0B0C" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="22" letter-spacing="1">DGR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B0B0C"/>
+  <!-- Outer Faceted Wolf Crest (W-shaped crown & ears) -->
+  <polygon points="14,13 23,23 32,18 41,23 50,13 52,30 43,42 32,53 21,42 12,30" fill="#FF5200"/>
+  <!-- Architectural Cheek Facets -->
+  <polygon points="14,13 23,23 21,35 12,30" fill="#FF6E29"/>
+  <polygon points="50,13 41,23 43,35 52,30" fill="#DF4600"/>
+  <!-- Fierce Minimalist Eyes -->
+  <polygon points="19,30 28,33.5 21.5,35.5" fill="#FFFFFF"/>
+  <polygon points="45,30 36,33.5 42.5,35.5" fill="#FFFFFF"/>
+  <!-- Muzzle & Nose Diamond -->
+  <polygon points="27.5,42 32,37.5 36.5,42 32,50.5" fill="#0B0B0C"/>
+  <polygon points="29.5,43 32,46.5 34.5,43" fill="#FFFFFF"/>
 </svg>

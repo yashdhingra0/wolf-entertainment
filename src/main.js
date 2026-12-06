@@ -1,4 +1,4 @@
-// DGR MARKETING & MEDIA AGENCY — Kinetic Animations, Deal Engine & Email Routing
+// WOLF ENTERTAINMENT — Kinetic Animations, Deal Engine & Email Routing
 
 const OFFICIAL_EMAIL = 'collabs.yash@gmail.com';
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -451,7 +451,7 @@ function wireEmailForm(formId, subjectLabel, submitDefaultLabel) {
 
     const formData = new FormData(form);
     const payload = {
-      _subject: `DGR Agency Enquiry — ${subjectLabel}`,
+      _subject: `Wolf Entertainment Enquiry — ${subjectLabel}`,
     };
     for (const [key, value] of formData.entries()) {
       const trimmed = String(value).trim();
@@ -525,7 +525,7 @@ function wireEmailForm(formId, subjectLabel, submitDefaultLabel) {
 
 wireEmailForm('form-creator', 'Creator Representation', 'Submit Profile');
 wireEmailForm('form-brand', 'Brand Campaign', 'Send Brief');
-wireEmailForm('form-inline', 'Direct Website Enquiry', 'Send to DGR Desk');
+wireEmailForm('form-inline', 'Direct Website Enquiry', 'Send to Wolf Desk');
 
 // Footer Year
 const yearEl = document.getElementById('footer-year');

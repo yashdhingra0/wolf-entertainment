@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DGR MARKETING & MEDIA AGENCY — 2026 Kinetic Modern CSS
+   WOLF ENTERTAINMENT — 2026 Kinetic Modern CSS
    ========================================================================== */
 
 *,
@@ -363,17 +363,21 @@ textarea {
 }
 
 .brand-monogram {
-  display: grid;
+  display: inline-grid;
   place-items: center;
-  inline-size: 2.45rem;
-  block-size: 2.45rem;
-  border-radius: var(--radius-sm);
-  background-color: var(--brand-orange);
-  color: var(--ink-dark);
-  font-family: var(--font-display);
-  font-size: 0.875rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  inline-size: 2.65rem;
+  block-size: 2.65rem;
+  flex-shrink: 0;
+  transition: transform var(--dur-fast) var(--ease-expo);
+}
+
+.brand-wordmark:hover .brand-monogram {
+  transform: scale(1.06);
+}
+
+.brand-monogram svg {
+  inline-size: 100%;
+  block-size: 100%;
 }
 
 .brand-title-group {
